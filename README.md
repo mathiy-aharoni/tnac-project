@@ -1,2 +1,2 @@
 # tnac-project
-Totally not Anki Competitor in Rust
+Totally not (an) Anki Competitor in Rust
